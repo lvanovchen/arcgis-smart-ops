@@ -11,12 +11,24 @@ node_modules
 dist
 dist-ssr
 *.local
+*.tsbuildinfo
+
+# Test artifacts
+test-results
+playwright-report
+blob-report
+coverage
+
+# Build caches
+.vite
+node_modules/.tmp
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
